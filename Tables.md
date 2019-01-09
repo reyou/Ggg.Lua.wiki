@@ -1,3 +1,21 @@
+The constructor
+```
+    {x=0, y=0}
+```
+is equivalent to
+```
+    {["x"]=0, ["y"]=0}
+```
+and the constructor
+```
+    {"red", "green", "blue"}
+```
+is equivalent to
+```
+    {[1]="red", [2]="green", [3]="blue"}
+```
+***
+
 * Title:	Programming in Lua : 2.5
   * Url:	https://www.lua.org/pil/2.5.html
 
