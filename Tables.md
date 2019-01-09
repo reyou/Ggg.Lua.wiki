@@ -9,4 +9,61 @@ We use tables to represent ordinary **arrays, symbol tables, sets, records, queu
 
 When we write `io.read`, we mean "the read entry from the io package". For Lua, that means "index the table io using the string "read" as the key".
 
+```
+-- read 10 lines storing them in a table
+a = {}
+for i = 1, 10 do
+    a[i] = "intro" .. i
+end
+-- print the lines
+for i, line in ipairs(a) do
+    print(i .. " " .. line)
+end
+```
+```
+1 intro1
+intro.lua:8
+2 intro2
+intro.lua:8
+3 intro3
+intro.lua:8
+4 intro4
+intro.lua:8
+5 intro5
+intro.lua:8
+6 intro6
+intro.lua:8
+7 intro7
+intro.lua:8
+8 intro8
+intro.lua:8
+9 intro9
+intro.lua:8
+10 intro10
+```
 
+***
+```
+i = 10
+j = "10"
+k = "+10"
+a = {}
+a[i] = "one value"
+a[j] = "another value"
+a[k] = "yet another value"
+print(a[j]) --> another value
+print(a[k]) --> yet another value
+print(a[tonumber(j)]) --> one value
+print(a[tonumber(k)]) --> one value
+```
+```
+another value
+intro.lua:8
+yet another value
+intro.lua:9
+one value
+intro.lua:10
+one value
+```
+
+***
