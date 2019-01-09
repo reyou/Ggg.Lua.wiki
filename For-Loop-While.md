@@ -2,6 +2,17 @@
 
 #### While
 ```
+a = {true, true, true}
+local i = 1
+while a[i] do
+    print(a[i])
+    i = i + 1
+end
+```
+
+***
+
+```
 x = 10
 local i = 1 -- local to the chunk
 while i <= x do
