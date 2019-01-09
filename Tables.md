@@ -67,3 +67,36 @@ one value
 ```
 
 ***
+
+### Linked List
+```
+tab = {
+    math.sin(1),
+    math.sin(2),
+    math.sin(3),
+    math.sin(4),
+    math.sin(5),
+    math.sin(6),
+    math.sin(7),
+    math.sin(8)
+}
+list = nil
+for i, line in ipairs(tab) do
+    list = {next = list, value = line}
+end
+l = list
+while l do
+    print(l.value)
+    l = l.next
+end
+```
+```
+0.98935824662338
+0.65698659871879
+-0.27941549819893
+-0.95892427466314
+-0.75680249530793
+0.14112000805987
+0.90929742682568
+0.8414709848079
+```
