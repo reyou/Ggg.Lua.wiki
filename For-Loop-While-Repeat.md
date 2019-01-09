@@ -99,3 +99,39 @@ print(a.x) -- same as print(a["x"])
 print(a.y) -- same as print(a["y"])
 ```
 ***
+```
+function f(x)
+    return 10
+end
+for i = 1, f(x) do
+    print(i)
+end
+print("***********************")
+for i = 10, 1, -1 do
+    print(i)
+end
+```
+```
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+***********************
+10
+9
+8
+7
+6
+5
+4
+3
+2
+1
+```
+***
