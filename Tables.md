@@ -1,3 +1,10 @@
+For those that really want their arrays starting at 0, it is not difficult to write the following:
+```
+    days = {[0]="Sunday", "Monday", "Tuesday", "Wednesday",
+            "Thursday", "Friday", "Saturday"}
+```
+***
+
 The constructor
 ```
     {x=0, y=0}
