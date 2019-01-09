@@ -1,5 +1,4 @@
-### Examples
-#### repeat
+### repeat
 ```
 i = 1
 a = {"hello", "hello", "hello", "qqq", ""}
@@ -23,7 +22,7 @@ done here
 
 ***
 
-#### While
+### While
 ```
 a = {true, true, true}
 local i = 1
@@ -46,7 +45,7 @@ end
 ```
 
 ***
-### For
+### for
 
 ```
 exp1 = 1
