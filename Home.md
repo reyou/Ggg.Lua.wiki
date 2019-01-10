@@ -1,3 +1,16 @@
+### select
+````
+print(string.find("hello hello", " hel")) --> 6  9
+print(select(1, string.find("hello hello", " hel"))) --> 6
+print(select(2, string.find("hello hello", " hel"))) --> 9
+````
+````
+6	9
+6	9
+9
+````
+***
+
 ### Local Variables and Blocks
 ```
 a = 20
