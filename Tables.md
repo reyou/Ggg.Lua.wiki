@@ -1,3 +1,17 @@
+### unpack
+```
+print(table.unpack {10, 20, 30}) --> 10   20   30
+a, b = table.unpack {10, 20, 30} -- a=10, b=20, 30 is discarded
+print(a)
+print(b)
+```
+```
+10	20	30
+10
+20
+```
+***
+
 For those that really want their arrays starting at 0, it is not difficult to write the following:
 ```
     days = {[0]="Sunday", "Monday", "Tuesday", "Wednesday",
