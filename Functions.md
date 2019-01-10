@@ -1,3 +1,5 @@
+Functions used by a Lua program can be defined **both in Lua and in C **(or in any other language used by the host application). For instance, all library functions are written in C; but this fact has no relevance to Lua programmers. When calling a function, **there is no difference between functions defined in Lua and functions defined in C**.
+
 * Title:	Programming in Lua : 2.6
   * Url:	https://www.lua.org/pil/2.6.html
 
