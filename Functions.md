@@ -1,3 +1,44 @@
+### Sandboxes
+
+* Title:	Programming in Lua : 6.1
+  * Url:	https://www.lua.org/pil/6.1.html
+
+What makes this example nice is that, after that redefinition, there is no way for the program to call the unrestricted open, except through the new, restricted version. It keeps the insecure version as a private variable in a closure, inaccessible from the outside. With this facility, you can build **Lua sandboxes** in Lua itself, with the usual benefit: flexibility. Instead of a one-size-fits-all solution, Lua offers you a meta-mechanism, so that you can tailor your environment for your specific security needs.
+````
+do
+    local oldOpen = io.open
+    io.open = function(filename, mode)
+        if access_OK(filename, mode) then
+            return oldOpen(filename, mode)
+        else
+            return nil, "access denied"
+        end
+    end
+end
+````
+***
+
+### Closures
+````
+names = {"Peter", "Paul", "Mary"}
+grades = {Mary = 10, Paul = 7, Peter = 8}
+table.sort(
+    names,
+    function(n1, n2)
+        return grades[n1] > grades[n2] -- compare the grades
+    end
+)
+for i, val in ipairs(names) do
+    print(val, grades[val])
+end
+````
+````
+Mary	10
+Peter	8
+Paul	7
+````
+***
+
 ### Examples
 ```
 function maximum(a)
