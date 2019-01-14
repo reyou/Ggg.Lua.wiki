@@ -1,3 +1,7 @@
+`require` is the preferred function in Lua for loading libraries.
+
+***
+
 ### select
 ````
 print(string.find("hello hello", " hel")) --> 6  9
