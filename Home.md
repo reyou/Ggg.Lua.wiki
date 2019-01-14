@@ -1,3 +1,7 @@
+Because Lua is an extension language, **frequently embedded in an application**, it cannot simply crash or exit when an error happens. Instead, whenever an error occurs, Lua ends the current chunk and returns to the application.
+
+***
+
 * Title:	Programming in Lua : 8.2
   * Url:	https://www.lua.org/pil/8.2.html
 
