@@ -1,3 +1,11 @@
+* Title:	Programming in Lua : 8.2
+  * Url:	https://www.lua.org/pil/8.2.html
+
+The standard implementation offers this support for Windows (DLL), Linux, FreeBSD, Solaris, and some other Unix implementations. It should not be difficult to extend this facility to other platforms; check your distribution. (To check it, run `print(loadlib())` from the Lua prompt and see the result. If it complains about bad arguments, then you have dynamic linking facility. Otherwise, the error message indicates that this facility is not supported or not installed.)
+
+
+***
+
 `require` is the preferred function in Lua for loading libraries.
 
 ***
