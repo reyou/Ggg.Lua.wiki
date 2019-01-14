@@ -1,3 +1,12 @@
+Despite its name, the error message does not have to be a string. Any Lua value that you pass to error will be returned by pcall:
+````
+    local status, err = pcall(function () error({code=121}) end)
+    print(err.code)  -->  121
+````
+**These mechanisms provide all we need to do exception handling in Lua**. We throw an exception with error and catch it with pcall. The error message identifies the kind or error.
+
+***
+
 ````
 local file, msg
     repeat
