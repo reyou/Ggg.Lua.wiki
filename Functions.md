@@ -1,3 +1,30 @@
+### Recursive
+```
+function recursive(input)
+    if (input == 0) then
+        return
+    end
+    recursive(input - 1)
+    print(input)
+end
+
+recursive(10)
+```
+```
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+```
+
+***
+
 ### Non-Global Functions
 ````
 Lib = {}
